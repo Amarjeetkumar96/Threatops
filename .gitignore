@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+build/
+dist/
+*.log
+backend/*.log
+frontend/*.log
+.env
+.env.*
+!.env.example
